@@ -1,0 +1,283 @@
+/* ========================================
+ * Terminal Mode Base Styles
+ * ========================================
+ */
+:root {
+    --terminal-bg: #1a1a1a;
+    --terminal-fg: #00ff00; /* Terminal green */
+    --terminal-dark-fg: #006400; /* Darker green for subtle text */
+    --terminal-border: #333;
+    --selection-bg: #006400;
+}
+
+body {
+    background-color: var(--terminal-bg);
+    color: var(--terminal-fg);
+    font-family: 'Fira Code', 'Courier New', monospace;
+    font-size: 1rem;
+    padding: 20px;
+    margin: 0;
+    min-height: 100vh;
+    box-sizing: border-box;
+}
+
+.terminal-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    border: 1px solid var(--terminal-border);
+    border-radius: 8px;
+    box-shadow: 0 0 20px rgba(0, 255, 0, 0.1);
+    background-color: rgba(0, 0, 0, 0.5);
+    padding: 20px;
+    height: calc(100vh - 40px);
+    display: flex;
+    flex-direction: column;
+}
+
+.terminal-banner {
+    font-size: 0.8rem;
+    color: #00ff00;
+    text-shadow: 0 0 5px rgba(0, 255, 0, 0.5);
+    margin-bottom: 20px;
+}
+
+.initial-message {
+    color: var(--terminal-fg);
+    margin-bottom: 20px;
+}
+
+/* ========================================
+ * Content and Command Section
+ * ========================================
+ */
+.terminal-output {
+    flex-grow: 1; /* Occupy remaining space above the input line */
+    overflow-y: auto;
+    padding-bottom: 10px;
+}
+
+.terminal-input-line {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 15px;
+    margin-top: auto;
+    padding-top: 10px;
+    border-top: 1px dashed var(--terminal-border);
+}
+
+.terminal-prompt {
+    display: flex;
+    gap: 5px;
+    line-height: 1.5;
+    flex-shrink: 0;
+}
+
+.prompt-text {
+    color: #00ff00;
+}
+
+.prompt-dir {
+    color: #00a0e0;
+}
+
+/* Hide the actual radio buttons */
+input[type="radio"] {
+    display: none;
+}
+
+.command-input {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    flex-grow: 1;
+}
+
+.cmd-label {
+    background-color: var(--terminal-fg);
+    color: var(--terminal-bg);
+    padding: 2px 8px;
+    border-radius: 3px;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    font-weight: bold;
+    font-size: 0.9rem;
+}
+
+.cmd-label:hover {
+    background-color: var(--terminal-bg);
+    color: var(--terminal-fg);
+}
+
+.gui-label {
+    text-decoration: none;
+    color: var(--terminal-fg);
+    background: none;
+    padding: 2px 8px;
+    border: 1px solid var(--terminal-fg);
+}
+
+.gui-label:hover {
+    background-color: var(--terminal-fg);
+    color: var(--terminal-bg);
+}
+
+.cursor {
+    animation: blink-cursor 1s infinite;
+}
+
+@keyframes blink-cursor {
+    0% { opacity: 1; }
+    50% { opacity: 0; }
+    100% { opacity: 1; }
+}
+
+/* ========================================
+ * Content Visibility with CSS (FIXED)
+ * ========================================
+ */
+
+/* Hide all content blocks by default */
+.content-block {
+    display: none;
+}
+
+/* Show content block based on checked radio button */
+#help-cmd:checked ~ #help-content,
+#about-cmd:checked ~ #about-content,
+#timeline-cmd:checked ~ #timeline-content,
+#projects-cmd:checked ~ #projects-content,
+#contact-cmd:checked ~ #contact-content,
+#clear-cmd:checked ~ #clear-content {
+    display: block;
+}
+
+/* ========================================
+ * Terminal Text Elements
+ * ========================================
+ */
+.terminal-response {
+    margin-bottom: 10px;
+    line-height: 1.5;
+}
+
+.highlight {
+    color: #00ff00;
+    font-weight: bold;
+}
+
+.link-like {
+    color: #00a0e0;
+    text-decoration: none;
+    cursor: pointer;
+    transition: color 0.2s ease;
+}
+
+.link-like:hover {
+    color: #fff;
+    text-decoration: underline;
+}
+
+.timeline-list, .projects-list {
+    list-style: none;
+    padding-left: 10px;
+}
+
+.timeline-list li {
+    position: relative;
+    padding-left: 20px;
+    margin-bottom: 15px;
+}
+
+.timeline-list li::before {
+    content: '|';
+    position: absolute;
+    left: 0;
+    top: 0;
+    color: #00a0e0;
+}
+
+.timeline-list li::after {
+    content: '---';
+    position: absolute;
+    left: 5px;
+    top: 0;
+    color: #00a0e0;
+}
+
+.projects-list li::before {
+    content: ' > ';
+    color: #00a0e0;
+}
+
+/* Selection color */
+::selection {
+    background-color: var(--selection-bg);
+    color: #fff;
+}
+
+/* Scrollbar styling for terminal look */
+::-webkit-scrollbar {
+    width: 10px;
+}
+
+::-webkit-scrollbar-track {
+    background: var(--terminal-bg);
+    border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb {
+    background-color: var(--terminal-dark-fg);
+    border-radius: 10px;
+    border: 2px solid var(--terminal-bg);
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background-color: var(--terminal-fg);
+}
+
+/* ========================================
+ * Responsive Design (for Mobile)
+ * ========================================
+ */
+@media (max-width: 768px) {
+    body {
+        padding: 10px;
+    }
+
+    .terminal-container {
+        padding: 15px;
+        height: calc(100vh - 20px);
+    }
+    
+    .terminal-banner {
+        font-size: 0.5rem; /* Smaller font for banner */
+    }
+
+    .terminal-prompt {
+        font-size: 0.9rem;
+    }
+
+    .terminal-response {
+        font-size: 0.9rem;
+    }
+
+    .command-input {
+        flex-direction: column; /* Stack buttons vertically */
+        align-items: flex-start;
+        gap: 8px;
+    }
+
+    .cmd-label, .gui-label {
+        font-size: 0.8rem;
+        padding: 4px 10px;
+        width: 100%;
+        text-align: center;
+    }
+
+    .terminal-input-line {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 10px;
+    }
+}

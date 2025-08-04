@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GitauMoses</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+    <!-- This navigation bar helps users jump to different sections of the portfolio. -->
+    <nav class="navbar">
+        <ul>
+            <li><a href="#about">About</a></li>
+            <li><a href="#timeline">Timeline</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#contact">Contact</a></li>
+            <li>
+            <a href="terminal.html" class="dev-mode-btn">
+                <span>Developer Mode</span>
+                <span class="dev-mode-tooltip">don't like gui? me too</span>
+            </a>
+        </li>
+        </ul>
+    </nav>
+    
+    <!-- This div is for a potential introductory animation or text. -->
+    <div class="intro-text"></div>
+
+    <!-- The Home section is the main landing page, featuring a grid and a face animation. -->
+    <section id="Home" class="home-section">
+        <!-- These grid cells create the background animation. -->
+        <div class="grid-cell" id="cell-1-1"></div><div class="grid-cell" id="cell-1-2"></div><div class="grid-cell" id="cell-1-3"></div><div class="grid-cell" id="cell-1-4"></div><div class="grid-cell" id="cell-1-5"></div><div class="grid-cell" id="cell-1-6"></div><div class="grid-cell" id="cell-1-7"></div><div class="grid-cell" id="cell-1-8"></div><div class="grid-cell" id="cell-1-9"></div>
+        <div class="grid-cell" id="cell-2-1"></div><div class="grid-cell" id="cell-2-2"></div><div class="grid-cell" id="cell-2-3"></div><div class="grid-cell" id="cell-2-4"></div><div class="grid-cell" id="cell-2-5"></div><div class="grid-cell" id="cell-2-6"></div><div class="grid-cell" id="cell-2-7"></div><div class="grid-cell" id="cell-2-8"></div><div class="grid-cell" id="cell-2-9"></div>
+        <div class="grid-cell" id="cell-3-1"></div><div class="grid-cell" id="cell-3-2"></div><div class="grid-cell" id="cell-3-3"></div><div class="grid-cell" id="cell-3-4"></div><div class="grid-cell" id="cell-3-5"></div><div class="grid-cell" id="cell-3-6"></div><div class="grid-cell" id="cell-3-7"></div><div class="grid-cell" id="cell-3-8"></div><div class="grid-cell" id="cell-3-9"></div>
+        <div class="grid-cell" id="cell-4-1"></div><div class="grid-cell" id="cell-4-2"></div><div class="grid-cell" id="cell-4-3"></div><div class="grid-cell" id="cell-4-4"></div><div class="grid-cell" id="cell-4-5"></div><div class="grid-cell" id="cell-4-6"></div><div class="grid-cell" id="cell-4-7"></div><div class="grid-cell" id="cell-4-8"></div><div class="grid-cell" id="cell-4-9"></div>
+        <div class="grid-cell" id="cell-5-1"></div><div class="grid-cell" id="cell-5-2"></div><div class="grid-cell" id="cell-5-3"></div><div class="grid-cell" id="cell-5-4"></div><div class="grid-cell" id="cell-5-5"></div><div class="grid-cell" id="cell-5-6"></div><div class="grid-cell" id="cell-5-7"></div><div class="grid-cell" id="cell-5-8"></div><div class="grid-cell" id="cell-5-9"></div>
+        <div class="grid-cell" id="cell-6-1"></div><div class="grid-cell" id="cell-6-2"></div><div class="grid-cell" id="cell-6-3"></div><div class="grid-cell" id="cell-6-4"></div><div class="grid-cell" id="cell-6-5"></div><div class="grid-cell" id="cell-6-6"></div><div class="grid-cell" id="cell-6-7"></div><div class="grid-cell" id="cell-6-8"></div><div class="grid-cell" id="cell-6-9"></div>
+        <div class="grid-cell" id="cell-7-1"></div><div class="grid-cell" id="cell-7-2"></div><div class="grid-cell" id="cell-7-3"></div><div class="grid-cell" id="cell-7-4"></div><div class="grid-cell" id="cell-7-5"></div><div class="grid-cell" id="cell-7-6"></div><div class="grid-cell" id="cell-7-7"></div><div class="grid-cell" id="cell-7-8"></div><div class="grid-cell" id="cell-7-9"></div>
+        <div class="grid-cell" id="cell-8-1"></div><div class="grid-cell" id="cell-8-2"></div><div class="grid-cell" id="cell-8-3"></div><div class="grid-cell" id="cell-8-4"></div><div class="grid-cell" id="cell-8-5"></div><div class="grid-cell" id="cell-8-6"></div><div class="grid-cell" id="cell-8-7"></div><div class="grid-cell" id="cell-8-8"></div><div class="grid-cell" id="cell-8-9"></div>
+        <div class="grid-cell" id="cell-9-1"></div><div class="grid-cell" id="cell-9-2"></div><div class="grid-cell" id="cell-9-3"></div><div class="grid-cell" id="cell-9-4"></div><div class="grid-cell" id="cell-9-5"></div><div class="grid-cell" id="cell-9-6"></div><div class="grid-cell" id="cell-9-7"></div><div class="grid-cell" id="cell-9-8"></div><div class="grid-cell" id="cell-9-9"></div>
+        <div class="face">
+            <div class="eyebrows">
+                <div class="brow_left">
+                    <img src="images/brow_left.svg" alt="Left Eyebrow">
+                </div>
+                <div class="brow_right">
+                    <img src="images/brow_right.svg" alt="Right Eyebrow">
+                </div>
+            </div>
+            <div class="eyesockets">
+                <img src="images/empty_eye_socket.svg" alt="Eye Sockets">
+            </div>
+            <div class="eyeballs">
+                <div class="leftball">
+                    <img src="images/eye_balls.svg" alt="Left Eyeball">
+                </div>
+                <div class="rightball">
+                    <img src="images/eye_balls.svg" alt="Right Eyeball">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- The About section provides key information about the developer, including bio, education, and skills. -->
+    <section id="about" class="about-section">
+        <div class="about-container">
+            <div class="about-header">
+                <h2>About Me</h2>
+                <div class="header-underline green"></div>
+            </div>
+            <div class="about-content">
+                <div class="main-info-cards">
+                    <div class="bio-card">
+                        <div class="card-header">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="green-text"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><line x1="16" y1="13" x2="8" y2="13"></line><line x1="16" y1="17" x2="8" y2="17"></line><line x1="10" y1="9" x2="8" y2="9"></line></svg>
+                            <h3>Bio</h3>
+                        </div>
+                            <p>I'm Moses Gitau, a deeply curious student with a passion for understanding how things work—whether through the logic of mathematics, the structure of code, or the stories behind ancient texts. I enjoy building meaningful projects, asking hard questions, and finding connections between fields like software, history, language, and philosophy. For me, learning isn't just a task—it's a way of life.</p>
+                        </div>
+                    <div class="education-experience-cards">
+                        <div class="education-card">
+                            <div class="card-header">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="green-text"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"></path><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"></path></svg>
+                                <h3>Education</h3>
+                            </div>
+                            <div class="card-content">
+                                <h4>BSc in Computer Science</h4>
+                                <p class="card-subtitle">Kenyatta University</p>
+                                <p class="card-date">2023 - Present</p>
+                            </div>
+                        </div>
+                        <div class="experience-card">
+                            <div class="card-header">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="green-text"><rect x="2" y="7" width="20" height="14" rx="2" ry="2"></rect><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"></path></svg>
+                                <h3>Experience</h3>
+                            </div>
+                            <div class="card-content">
+                                <h4>IT Intern</h4>
+                                <p class="card-subtitle">Nairobi City Council</p>
+                                <p class="card-date">May - August 2024</p>
+                                <h4>Insurance Sales Intern</h4>
+                                <p class="card-subtitle">Britam</p>
+                                <p class="card-date">June 2025 - Present</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="profile-info-card">
+                    <div class="profile-image-container">
+                        <div class="profile-image-placeholder">
+                            <img src="images/me.jpg" alt="my image" class="">
+                            </div>
+                    </div>
+                    <h2 class="profile-name">Gitau Moses</h2>
+                    <p class="profile-title">Computer Science Student</p>
+                    <div class="skills-list">
+                        <span class="skill-tag green-background">Python</span>
+                        <span class="skill-tag green-background">HTML</span>
+                        <span class="skill-tag green-background">CSS</span>
+                        <span class="skill-tag green-background">Database Management</span>
+                    </div>
+                    <button class="download-button">
+                        <!-- This link allows users to download the resume file. -->
+                        <a href="/Gitau's Resume.docx" download>
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="7 10 12 15 17 10"></polyline><line x1="12" y1="15" x2="12" y2="3"></line></svg>
+                            Download Resume
+                        </a>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+        <!-- The Timeline section details key milestones and experiences in the developer's journey. -->
+    <section id="timeline" class="timeline-section">
+        <div class="timeline-container">
+            <h2 class="timeline-header">Timeline</h2>
+            <div class="timeline-wrapper">
+                <div class="timeline-event">
+                    <div class="timeline-event-content">
+                        <span class="timeline-date">2019 - 2022</span>
+                        <h3 class="timeline-title">High School</h3>
+                        <p class="timeline-description">
+                            Successfully completed my high school education at Othaya Boys High School, laying the foundation for my academic pursuits by scoring 80/84 in KCSE and being school president.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="timeline-event">
+                    <div class="timeline-event-content">
+                        <span class="timeline-date">2023 - Present</span>
+                        <h3 class="timeline-title">Kenyatta University</h3>
+                        <p class="timeline-description">
+                            Currently pursuing a Bachelor of Science in Computer Science, focusing on theoretical computer science and mathematics.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="timeline-event">
+                    <div class="timeline-event-content">
+                        <span class="timeline-date">May 2024 - August 2024</span>
+                        <h3 class="timeline-title">IT Intern at Nairobi City Council</h3>
+                        <p class="timeline-description">
+                            Gained practical experience in IT administration and support, contributing to system maintenance and network management.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="timeline-event">
+                    <div class="timeline-event-content">
+                        <span class="timeline-date">June 2025 - Present</span>
+                        <h3 class="timeline-title">Insurance Sales Intern at Britam</h3>
+                        <p class="timeline-description">
+                            Explored the financial sector, assisting with data analysis and client relations within the insurance department.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="timeline-event">
+                    <div class="timeline-event-content">
+                        <span class="timeline-date">July 2025 - Present</span>
+                        <h3 class="timeline-title">PowerLearn Project Student</h3>
+                        <p class="timeline-description">
+                            Enhance my skills in various programming languages and modern development frameworks through the PowerLearn Project. Creating meaningful connections with mentors, industry experts, and fellow students.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+        <!-- The Projects section showcases key projects, skills, and a link to the developer's GitHub. -->
+    <section id="projects" class="projects-section">
+        <div class="projects-container">
+            <h2 class="projects-header">Projects</h2>
+            <p class="projects-subtitle">Here are some of the projects I've worked on, showcasing my skills in various technologies and problem domains.</p>
+            <div class="projects-grid">
+                <!-- Project Card 1: Past Paper Hub -->
+                <div class="project-card">
+                    <div class="project-image-placeholder green-bg">
+                        <!-- SVG icon for a book, representing a learning platform. -->
+                        <svg xmlns="http://www.w3.org/2000/svg" width="60" height="60" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-book-open"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"></path><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"></path></svg>
+                    </div>
+                    <h3 class="project-title">Past Paper Hub</h3>
+                    <p class="project-description">A platform where students can upload and download learning resources such as past papers, notes, and study materials.</p>
+                    <div class="project-tags">
+                        <span class="tag green-text">Web Development</span>
+                        <span class="tag green-text">Flask</span>
+                        <span class="tag green-text">Pymysql</span>
+                        <span class="tag green-text">Bootstrap</span>
+                    </div>
+                </div>
+
+                <!-- Project Card 2: Insurance Website -->
+                <div class="project-card">
+                    <div class="project-image-placeholder green-bg">
+                        <!-- SVG icon for a dollar sign, representing a financial project. -->
+                        <svg xmlns="http://www.w3.org/2000/svg" width="60" height="60" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-dollar-sign"><line x1="12" y1="1" x2="12" y2="23"></line><path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"></path></svg>
+                    </div>
+                    <h3 class="project-title">Insurance Website</h3>
+                    <p class="project-description">A responsive website connecting insurance agents to customers, allowing clients to schedule meetings and consultations easily.</p>
+                    <div class="project-tags">
+                        <span class="tag green-text">Flask</span>
+                        <span class="tag green-text">Alpine JS</span>
+                        <span class="tag green-text">Web Development</span>
+                    </div>
+                </div>
+
+                <!-- Project Card 3: GitHub Link -->
+                <div class="project-card explore-github-card">
+                    <div class="project-image-placeholder green-bg">
+                        <!-- SVG icon for GitHub. -->
+                        <svg xmlns="http://www.w3.org/2000/svg" width="60" height="60" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-github"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.8c0-1.4-.4-2.8-1.1-4s-1.9-2.2-3.1-2.9c-2.4-1.4-4-2.1-4-2.1s-1.6.7-4.1 2.1c-1.2.7-2 1.6-2.9 2.9-1.1 1.2-1.9 2.6-2.9 4c-1.1 1.2-2.3 2-3.8 2.2V19"></path><path d="M9 19c1.5 0 2.5.5 3.5.5s2 0 3.5-.5"></path><path d="M12 11.5c-2.2 0-4-1.8-4-4s1.8-4 4-4 4 1.8 4 4-1.8 4-4 4z"></path></svg>
+                    </div>
+                    <h3 class="project-title">Want to explore more?</h3>
+                    <p class="project-description">Check out my GitHub profile to see more of my projects, code, and contributions.</p>
+                    <a href="https://github.com/GitauMoses" class="github-link" target="_blank">
+                        <button class="github-button">
+                            Explore my GitHub
+                        </button>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+        <!-- The Contact section provides ways for visitors to get in touch. -->
+    <section id="contact" class="contact-section">
+        <div class="contact-container">
+            <h2 class="contact-header">Get In Touch</h2>
+            <p class="contact-subtitle">Have a question or want to work together? Feel free to drop me a message. I'd love to hear from you!</p>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <h3 class="info-header">Contact Information</h3>
+                    <p class="info-text">Fill up the form and I'll get back to you as soon as possible.</p>
+                    <div class="contact-details">
+                        <div class="detail-item">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="green-text"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
+                            <span>mosesgitaukam@gmail.com</span>
+                        </div>
+                        <div class="detail-item">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="green-text"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-3.67-1.07A16.98 16.98 0 0 1 3 14c-1.57-.2-2.92-1-3-3.5a1.2 1.2 0 0 1 .42-1.34L.42 9a1.9 1.9 0 0 1 1.76-1.1l4-1a2 2 0 0 1 2.51 2.13L8 9c0 .7-.17 1.39-.5 2.03a11.9 11.9 0 0 0 2.22 2.22c.64-.33 1.33-.5 2.03-.5l.93-.24a2 2 0 0 1 2.13 2.5z"></path></svg>
+                            <span>+254725072132</span>
+                        </div>
+                        <div class="detail-item">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="green-text"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5S10.62 6.5 12 6.5s2.5 1.12 2.5 2.5S13.38 11.5 12 11.5z"></path></svg>
+                            <span>Nairobi, Kenya</span>
+                        </div>
+                    </div>
+                    <div class="connect-socials">
+                        <h3 class="info-header">Connect with me</h3>
+                        <div class="social-links">
+                            <a href="https://github.com/GitauMoses" class="social-link" target="_blank">
+                                <i class="fab fa-github fa-2x"></i>
+                            </a>
+
+                            <a href="https://www.linkedin.com/in/moses-gitau-685b8b260/" class="social-link" target="_blank">
+                                <i class="fab fa-linkedin fa-2x"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                <!-- This section is for a contact form. Since we can't send messages with just HTML and CSS, this button will open the user's email client. -->
+                <div class="contact-form-card">
+                    <a href="mailto:gmosesgitaukam@gmail.com" class="submit-button" style="display: block; text-align: center; width: 100%; max-width: 300px; padding: 12px 24px; font-size: 1rem; cursor: pointer; border-radius: 8px; border: none; text-decoration: none;">Send Message</a>
+                </div>
+            </div>
+        </div>
+    </section>
+</body>
+</html>

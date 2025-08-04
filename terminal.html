@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Moses Gitao - Dev Mode</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@300..700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="terminal.css">
+</head>
+<body>
+
+    <div class="terminal-container">
+        <input type="radio" id="help-cmd" name="terminal-cmd" checked>
+        <input type="radio" id="about-cmd" name="terminal-cmd">
+        <input type="radio" id="timeline-cmd" name="terminal-cmd">
+        <input type="radio" id="projects-cmd" name="terminal-cmd">
+        <input type="radio" id="contact-cmd" name="terminal-cmd">
+        <input type="radio" id="clear-cmd" name="terminal-cmd">
+
+        <div id="help-content" class="content-block terminal-output">
+            <pre class="terminal-banner">
+  ░▒▓██████▓▒░░▒▓█▓▒░▒▓████████▓▒░▒▓██████▓▒░░▒▓█▓▒░░▒▓█▓▒░      ░▒▓██████████████▓▒░ ░▒▓██████▓▒░ ░▒▓███████▓▒░▒▓████████▓▒░░▒▓███████▓▒░ 
+░▒▓█▓▒░░▒▓█▓▒░▒▓█▓▒░  ░▒▓█▓▒░  ░▒▓█▓▒░░▒▓█▓▒░▒▓█▓▒░░▒▓█▓▒░      ░▒▓█▓▒░░▒▓█▓▒░░▒▓█▓▒░▒▓█▓▒░░▒▓█▓▒░▒▓█▓▒░      ░▒▓█▓▒░      ░▒▓█▓▒░        
+░▒▓█▓▒░      ░▒▓█▓▒░  ░▒▓█▓▒░  ░▒▓█▓▒░░▒▓█▓▒░▒▓█▓▒░░▒▓█▓▒░      ░▒▓█▓▒░░▒▓█▓▒░░▒▓█▓▒░▒▓█▓▒░░▒▓█▓▒░▒▓█▓▒░      ░▒▓█▓▒░      ░▒▓█▓▒░        
+░▒▓█▓▒▒▓███▓▒░▒▓█▓▒░  ░▒▓█▓▒░  ░▒▓████████▓▒░▒▓█▓▒░░▒▓█▓▒░      ░▒▓█▓▒░░▒▓█▓▒░░▒▓█▓▒░▒▓█▓▒░░▒▓█▓▒░░▒▓██████▓▒░░▒▓██████▓▒░  ░▒▓██████▓▒░  
+░▒▓█▓▒░░▒▓█▓▒░▒▓█▓▒░  ░▒▓█▓▒░  ░▒▓█▓▒░░▒▓█▓▒░▒▓█▓▒░░▒▓█▓▒░      ░▒▓█▓▒░░▒▓█▓▒░░▒▓█▓▒░▒▓█▓▒░░▒▓█▓▒░      ░▒▓█▓▒░▒▓█▓▒░             ░▒▓█▓▒░ 
+░▒▓█▓▒░░▒▓█▓▒░▒▓█▓▒░  ░▒▓█▓▒░  ░▒▓█▓▒░░▒▓█▓▒░▒▓█▓▒░░▒▓█▓▒░      ░▒▓█▓▒░░▒▓█▓▒░░▒▓█▓▒░▒▓█▓▒░░▒▓█▓▒░      ░▒▓█▓▒░▒▓█▓▒░             ░▒▓█▓▒░ 
+ ░▒▓██████▓▒░░▒▓█▓▒░  ░▒▓█▓▒░  ░▒▓█▓▒░░▒▓█▓▒░░▒▓██████▓▒░       ░▒▓█▓▒░░▒▓█▓▒░░▒▓█▓▒░░▒▓██████▓▒░░▒▓███████▓▒░░▒▓████████▓▒░▒▓███████▓▒░  
+                                                                                                                                          
+                                                                                                     
+            </pre>
+            <p class="initial-message">Welcome to the interactive terminal. Click a command button below to start.</p>
+            <p class="terminal-prompt">
+                <span class="prompt-text">user@moses-portfolio</span>:<span class="prompt-dir">~/dev-mode</span>$ help
+            </p>
+            <div class="terminal-response">
+                <pre>
+Available commands:
+Click the buttons below to interact with the site.
+'about' - Learn about me and my skills.
+'timeline' - View my professional and academic history.
+'projects' - See a list of my key projects.
+'contact' - Find out how to get in touch.
+'clear' - Clear the terminal screen.
+'gui' - Go back to the graphical user interface.
+                </pre>
+            </div>
+        </div>
+
+        <div id="about-content" class="content-block terminal-output">
+            <p class="terminal-prompt">
+                <span class="prompt-text">user@moses-portfolio</span>:<span class="prompt-dir">~/dev-mode</span>$ about
+            </p>
+            <div class="terminal-response">
+                <p>
+                    <span class="highlight">Name:</span> Moses Gitau<br>
+                    <span class="highlight">Title:</span> Software Developer & Student<br>
+                    <span class="highlight">Bio:</span> 'm Moses Gitau, a deeply curious student with a passion for understanding how things work—whether through the logic of mathematics, the structure of code, or the stories behind ancient texts. I enjoy building meaningful projects, asking hard questions, and finding connections between fields like software, history, language, and philosophy. For me, learning isn't just a task—it's a way of life.</p>
+                        </p>
+                <p>
+                    <span class="highlight">Skills:</span> Web Development, Java, Python, JavaScript, Bootstrap CSS, SQL, Git.
+                </p>
+            </div>
+        </div>
+
+        <div id="timeline-content" class="content-block terminal-output">
+            <p class="terminal-prompt">
+                <span class="prompt-text">user@moses-portfolio</span>:<span class="prompt-dir">~/dev-mode</span>$ timeline
+            </p>
+            <div class="terminal-response">
+                <ul class="timeline-list">
+                    <li><span class="highlight">[2019 - 2022]</span> High School</li>
+                    <li><span class="highlight">[2023 - Present]</span> Kenyatta University</li>
+                    <li><span class="highlight">[May 2024 - August 2024]</span> IT Intern at Nairobi City Council</li>
+                    <li><span class="highlight">[June 2025 - Present]</span> Insurance Intern at Britam</li>
+                    <li><span class="highlight">[2025 - Present]</span> PowerLearn Project Student</li>
+                </ul>
+            </div>
+        </div>
+
+        <div id="projects-content" class="content-block terminal-output">
+            <p class="terminal-prompt">
+                <span class="prompt-text">user@moses-portfolio</span>:<span class="prompt-dir">~/dev-mode</span>$ projects
+            </p>
+            <div class="terminal-response">
+                <ul class="projects-list">
+                    <li>
+                        <span class="highlight">[Project: Past Paper Hub]</span>
+                        <br>  <span class="text">A platform for students to upload and download learning resources.</span>
+                        <br>  <span class="sub-text">Technologies: Web Development, Flask, Pymysql, Bootstrap.</span>
+                    </li>
+                    <li>
+                        <span class="highlight">[Project: Insurance Website]</span>
+                        <br>  <span class="text">Connecting insurance agents to customers for meeting scheduling.</span>
+                        <br>  <span class="sub-text">Technologies: Flask, Alpine JS, Web Development</span>
+                    </li>
+                    <li>
+                        <span class="highlight">[Explore GitHub]</span>
+                        <br>  <span class="text">To see more projects, visit my GitHub profile.</span>
+                        <br>  <a href="[https://github.com/GitauMoses]" class="link-like">github.com/GitauMoses</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+
+        <div id="contact-content" class="content-block terminal-output">
+            <p class="terminal-prompt">
+                <span class="prompt-text">user@moses-portfolio</span>:<span class="prompt-dir">~/dev-mode</span>$ contact
+            </p>
+            <div class="terminal-response">
+                <p>
+                    <span class="highlight">Get in Touch:</span><br>
+                    Email: <span class="link-like">mosesgitaukam@gmail.com</span><br>
+                    Phone: <span class="link-like">+254725072132</span><br>
+                    Location: <span class="link-like">Nairobi, Kenya</span>
+                </p>
+            </div>
+        </div>
+
+        <div id="clear-content" class="content-block terminal-output">
+            </div>
+
+        <div class="terminal-input-line">
+            <p class="terminal-prompt">
+                <span class="prompt-text">user@moses-portfolio</span>:<span class="prompt-dir">~/dev-mode</span>$
+            </p>
+            <div class="command-input">
+                <label for="help-cmd" class="cmd-label">help</label>
+                <label for="about-cmd" class="cmd-label">about</label>
+                <label for="timeline-cmd" class="cmd-label">timeline</label>
+                <label for="projects-cmd" class="cmd-label">projects</label>
+                <label for="contact-cmd" class="cmd-label">contact</label>
+                <label for="clear-cmd" class="cmd-label">clear</label>
+                <a href="index.html" class="cmd-label gui-label">gui</a>
+            </div>
+            <span class="cursor">_</span>
+        </div>
+    </div>
+</body>
+</html>
